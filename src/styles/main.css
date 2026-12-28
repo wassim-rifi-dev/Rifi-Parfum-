@@ -19,6 +19,10 @@
 }
 @keyframes rise { from { transform: translateY(40px); opacity: 0; } }
 
+/* écran de chargement : l'arche se remplit */
+@theme inline { --animate-fill: fill 1.8s cubic-bezier(.45, 0, .25, 1) infinite alternate; }
+@keyframes fill { from { translate: 0 92%; } to { translate: 0 12%; } }
+
 /* variantes : mêmes points de rupture (inclus) que le design d'origine */
 @custom-variant max820 (@media (max-width: 820px));
 @custom-variant max720 (@media (max-width: 720px));

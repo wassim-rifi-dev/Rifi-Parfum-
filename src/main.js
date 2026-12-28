@@ -1,6 +1,7 @@
 import sprite from "./components/logo-sprite.svg?raw";
 import { initChips, show } from "./features/chips.js";
 import { initLanguage } from "./features/language.js";
+import { hideLoader, initLoader } from "./features/loader.js";
 import { initPicker } from "./features/picker.js";
 import { initRail } from "./features/rail.js";
 import { collectStatic } from "./lib/i18n.js";
@@ -16,6 +17,7 @@ import { state } from "./state.js";
 document.body.insertAdjacentHTML("afterbegin", sprite + nav() + hero() + parfums() + offres() + commander() + footer() + dock());
 
 // l'ordre compte : textes fixes d'abord, listes dynamiques ensuite
+initLoader();
 collectStatic();
 initChips();
 initRail();
@@ -47,4 +49,5 @@ fonts
   .catch(() => {})
   .then(() => import("./three/start.js"))
   .then(({ start3d }) => start3d())
-  .catch(e => { console.error(e); plain(); });;
+  .catch(e => { console.error(e); plain(); })
+  .finally(hideLoader);
