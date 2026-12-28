@@ -34,7 +34,7 @@
 @layer base {
   :root { color-scheme: dark; --bg: #0E2621; --deep: #081814; --gold: #D2B06A; --gold2: #E9D29A; --ink: #F2EAD8; --mute: #B9C2B5; --line: #2C4A42; }
   * { box-sizing: border-box; min-width: 0; }
-  html { scroll-behavior: smooth; scroll-padding-top: 76px; }
+  html { scroll-behavior: smooth; scroll-padding-top: 64px; }
   body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.6 "Reem Kufi", system-ui, sans-serif; overflow-x: clip; }
   h1, h2, h3 { font-family: Marcellus, serif; font-weight: 400; line-height: 1.05; margin: 0; }
   a { color: var(--gold2); }

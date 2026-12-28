@@ -4,9 +4,9 @@ const link = "text-mute no-underline hover:text-ink";
 
 export const nav = () => `
 <nav aria-label="Navigation principale" class="sticky top-0 z-10 border-b border-line bg-[rgba(14,38,33,.92)] [backdrop-filter:blur(8px)]">
-<div class="mx-auto flex h-[76px] max-w-[1240px] items-center gap-6 px-5 max720:gap-2.5">
+<div class="mx-auto flex h-16 max-w-[1240px] items-center gap-6 px-5 max720:gap-2.5">
 <a class="flex items-center gap-2.5 whitespace-nowrap font-head text-[20px] tracking-[.08em] text-ink no-underline" href="#top" aria-label="Rifi Parfum, accueil">
-<svg width="130" height="64" aria-hidden="true"><use href="#logo"/></svg>
+<svg width="108" height="52" aria-hidden="true"><use href="#logo"/></svg>
 </a>
 <ul class="m-0 ms-auto flex list-none gap-[22px] p-0 max720:hidden">
 <li><a class="${link}" href="#parfums">Nos parfums</a></li>
