@@ -1,20 +1,11 @@
-import sprite from "./components/logo-sprite.svg?raw";
 import { initChips, show } from "./features/chips.js";
 import { initLanguage } from "./features/language.js";
 import { hideLoader, initLoader } from "./features/loader.js";
 import { initPicker } from "./features/picker.js";
 import { initRail } from "./features/rail.js";
 import { collectStatic } from "./lib/i18n.js";
-import { commander } from "./sections/commander.js";
-import { dock, initDock } from "./sections/dock.js";
-import { footer } from "./sections/footer.js";
-import { hero } from "./sections/hero.js";
-import { nav } from "./sections/nav.js";
-import { offres } from "./sections/offres.js";
-import { parfums } from "./sections/parfums.js";
+import { initDock } from "./sections/dock.js";
 import { state } from "./state.js";
-
-document.body.insertAdjacentHTML("afterbegin", sprite + nav() + hero() + parfums() + offres() + commander() + footer() + dock());
 
 // l'ordre compte : textes fixes d'abord, listes dynamiques ensuite
 initLoader();
@@ -25,7 +16,7 @@ initPicker();
 initLanguage();
 initDock();
 
-// la page est construite en JS : on rejoue l'ancre de l'URL
+// la 3D change la hauteur de la page : on rejoue l'ancre de l'URL
 if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView({ behavior: "instant" });
 
 /* retour aux dessins SVG si la 3D échoue */
